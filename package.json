@@ -1,8 +1,10 @@
 {
-  "name": "开源 js 库设计",
+  "name": "mode-jstoolpack",
   "version": "1.0.0",
-  "description": "",
-  "main": "index.js",
+  "description": "This is a JavaScript repository for learning.",
+  "main": "dist/index.common.js",
+  "module":"dist/index.esm.js",
+  "browser":"dist/index.umd.js",
   "scripts": {
     "test": "jest",
     "build": "rollup -c"
@@ -23,5 +25,9 @@
     "ts-jest": "^29.4.6",
     "ts-node": "^10.9.2",
     "typescript": "^5.9.3"
-  }
+  },
+  "files": [
+    "/dist",
+    "LICENSE"
+  ]
 }
